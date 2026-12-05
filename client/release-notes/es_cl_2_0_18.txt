@@ -1,0 +1,3 @@
+NEEBLES Boss 2.0.18
+
+Actualización selectiva de seguridad del runtime doméstico: APT, Curl, OpenSSL, glibc, Expat y bibliotecas relacionadas. Se conserva el mecanismo existente de Critical Update.

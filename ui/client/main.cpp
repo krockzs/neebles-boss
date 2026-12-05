@@ -199,7 +199,7 @@ int main(int argc, char *argv[])
     );
 
     app.setApplicationVersion(
-        QStringLiteral("2.0.17")
+        QStringLiteral("2.0.18")
     );
 
     app.setOrganizationName(

@@ -1,0 +1,3 @@
+NEEBLES Boss 2.0.18
+
+Selective security refresh of the domestic runtime: APT, Curl, OpenSSL, glibc, Expat and related libraries. The existing Critical Update mechanism is retained.
