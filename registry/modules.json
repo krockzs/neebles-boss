@@ -3,8 +3,8 @@
   "modules": {
     "neebles-connect": {
       "repo": "https://github.com/krockzs/neebles-connect.git",
-      "commit": "1c600d0c83c7657c5d529a87c1b04e1577100d8d",
-      "version": "1.0.8",
+      "commit": "d39ecea67b32f4e4559344ec496b3d2d07cfe0bd",
+      "version": "1.0.9",
       "short_name": "Connect",
       "depends_install": {
         "neebles-secrets": {
